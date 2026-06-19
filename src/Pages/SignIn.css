@@ -1,0 +1,91 @@
+.signin {
+    position: relative;
+    height: 100vh;
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.6),
+            rgba(0, 0, 0, 0.8)),
+        url("https://wallpapers.com/images/featured/netflix-background-gs7hjuwvv2g0e9fj.jpg");
+
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+}
+
+.netflix-logo {
+    position: absolute;
+    top: 25px;
+    left: 50px;
+    color: #E50914;
+    font-size: 48px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    z-index: 10;
+}
+
+.signin-box {
+    width: 400px;
+    background: rgba(0, 0, 0, 0.82);
+    padding: 60px;
+    border-radius: 8px;
+    z-index: 10;
+}
+
+.signin-box h2 {
+    color: white;
+    margin-bottom: 30px;
+    font-size: 34px;
+}
+
+.signin-box input {
+    width: 100%;
+    padding: 16px;
+    margin-bottom: 18px;
+    border: none;
+    border-radius: 5px;
+    background: #333;
+    color: white;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+.signin-box button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 5px;
+    background: #E50914;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.signin-options {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+    color: #b3b3b3;
+    font-size: 13px;
+}
+
+.signup-text {
+    margin-top: 35px;
+    color: #737373;
+}
+
+.signup-text span {
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.signup-text span:hover {
+    text-decoration: underline;
+}

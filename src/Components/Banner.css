@@ -1,0 +1,237 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap');
+
+
+.banner {
+
+    position: relative;
+    width: 100%;
+    height: 580px;
+    /* Netflix banner height */
+    overflow: hidden;
+    background: black;
+    font-family: Inter, Arial, sans-serif;
+
+}
+
+
+/* Youtube Background */
+
+.youtube-video {
+
+    position: absolute;
+    top: -30px;
+    left: 0;
+
+    width: 100%;
+    height: 500px;
+
+    z-index: 1;
+
+    pointer-events: none;
+
+}
+
+
+.youtube-video iframe {
+
+    width: 100% !important;
+    height: 650px !important;
+
+    border: none;
+
+    object-fit: cover;
+
+}
+
+
+/* Dark Gradient Overlay */
+
+.banner::after {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background:
+
+        linear-gradient(90deg,
+            rgba(0, 0, 0, 0.85) 0%,
+            rgba(0, 0, 0, 0.4) 50%,
+            rgba(0, 0, 0, 0.8) 100%),
+
+        linear-gradient(0deg,
+            #111 0%,
+            transparent 30%);
+
+    z-index: 2;
+
+}
+
+
+
+
+
+
+/* Text Content */
+
+.banner-content {
+
+    position: absolute;
+
+    top: 76%;
+
+    left: 60px;
+
+    transform: translateY(-50%);
+
+    z-index: 3;
+
+    color: white;
+
+    max-width: 520px;
+
+}
+
+
+
+.banner-content h1 {
+
+    font-size: 55px;
+
+    font-weight: 900;
+
+    margin-bottom: 20px;
+
+    letter-spacing: -2px;
+
+}
+
+
+
+.banner-content p {
+
+    font-size: 18px;
+
+    line-height: 1.5;
+
+    color: #ddd;
+
+}
+
+
+
+/* Netflix Sound Button */
+
+
+.sound-btn {
+
+    position: absolute;
+
+    right: 50px;
+
+    bottom: 45px;
+
+
+    width: 45px;
+
+    height: 45px;
+
+
+    border-radius: 50%;
+
+
+    border: 1px solid rgba(255, 255, 255, 0.7);
+
+
+    background: rgba(0, 0, 0, 0.6);
+
+
+    color: white;
+
+
+    font-size: 20px;
+
+
+    cursor: pointer;
+
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+
+    z-index: 5;
+
+
+    transition: 0.3s ease;
+
+}
+
+
+
+.sound-btn:hover {
+
+    background: white;
+
+    color: black;
+
+    transform: scale(1.1);
+
+}
+
+
+
+/* Mobile */
+
+@media(max-width:768px) {
+
+    .banner {
+
+        height: 400px;
+
+    }
+
+
+    .youtube-video iframe {
+
+        height: 450px !important;
+
+    }
+
+
+    .banner-content {
+
+        left: 25px;
+
+        max-width: 350px;
+
+    }
+
+
+    .banner-content h1 {
+
+        font-size: 38px;
+
+    }
+
+
+    .banner-content p {
+
+        font-size: 15px;
+
+    }
+
+
+    .sound-btn {
+
+        right: 20px;
+
+        bottom: 25px;
+
+    }
+
+}

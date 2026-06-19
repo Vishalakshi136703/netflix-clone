@@ -1,0 +1,40 @@
+.row {
+    margin-left: 20px;
+    margin-top: 30px;
+    color: white;
+}
+
+
+.row h2 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+
+.posters {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    padding-bottom: 10px;
+    padding-right: 20px;
+}
+
+
+.posters::-webkit-scrollbar {
+    display: none;
+}
+
+
+.poster {
+    width: 220px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+
+.poster:hover {
+    transform: scale(1.08);
+}
